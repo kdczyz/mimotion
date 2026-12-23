@@ -3,10 +3,7 @@ name: MiMotion
 on:
   schedule:
     # Separate UTC hours preserve the planned Beijing hour for notifications.
-    - cron: '25 1 * * *'
-    - cron: '25 7 * * *'
-    - cron: '25 10 * * *'
-    - cron: '25 14 * * *'
+    - cron: '0 4 * * *'
   workflow_dispatch:
     inputs:
       mode:
